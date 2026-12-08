@@ -3,7 +3,7 @@ export function egp(n: number): string {
   return `EGP ${v.replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
 }
 
-/** "+201001234567" -> "201001234567" for wa.me links. */
+/** "+201014009981" -> "201014009981" for wa.me links. */
 export function waNumber(phone: string): string {
   return phone.replace(/[^\d]/g, "");
 }
