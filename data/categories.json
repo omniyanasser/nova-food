@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "id": "cat-nova-signatures",
+      "name": "Nova Signature Rolls",
+      "description": "Exclusive celestial-inspired maki and fusion rolls crafted with premium ingredients",
+      "displayOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "cat-traditional-maki",
+      "name": "Classic Maki Rolls",
+      "description": "Timeless traditional Japanese rolled sushi with fresh nori and sushi rice",
+      "displayOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "cat-nigiri-sashimi",
+      "name": "Nigiri & Premium Sashimi",
+      "description": "Expertly cut raw fish slices and hand-pressed seasoned rice bites",
+      "displayOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "cat-sharing-platters",
+      "name": "Nova Sharing Platters",
+      "description": "Curated large sets and combo boxes ideal for sharing",
+      "displayOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "cat-starters-drinks",
+      "name": "Appetizers & Beverages",
+      "description": "Warm starters, authentic soups, sides, and refreshing drinks",
+      "displayOrder": 5,
+      "isActive": true
+    }
+  ]
+}

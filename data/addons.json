@@ -1,0 +1,28 @@
+{
+  "addOns": [
+    {
+      "id": "addon-truffle-mayo",
+      "name": "Truffle Mayo Dip",
+      "price": 30.0,
+      "isAvailable": true
+    },
+    {
+      "id": "addon-spicy-sriracha",
+      "name": "Spicy Sriracha Sauce",
+      "price": 20.0,
+      "isAvailable": true
+    },
+    {
+      "id": "addon-pickled-ginger",
+      "name": "Extra Pickled Ginger & Wasabi Set",
+      "price": 18.0,
+      "isAvailable": true
+    },
+    {
+      "id": "addon-chopsticks",
+      "name": "Premium Reusable Wooden Chopsticks",
+      "price": 25.0,
+      "isAvailable": true
+    }
+  ]
+}

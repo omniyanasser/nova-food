@@ -1,0 +1,12 @@
+{
+  "restaurant": {
+    "name": "NOVA SUSHI",
+    "japaneseName": "新星寿司",
+    "concept": "Modern Japanese & Celestial Sushi Fusion",
+    "currency": "EGP",
+    "isAvailable": true,
+    "contact": "+201001234567",
+    "address": "Tagamoa, New Cairo, Egypt",
+    "operatingHours": "12:00 PM - 12:00 AM"
+  }
+}
